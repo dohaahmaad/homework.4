@@ -1,0 +1,84 @@
+<DOCTYPE html!>
+<html>
+<head>
+<title>Form and Dropdown</title>
+<style>
+} body
+; font-family: Arial, sans-serif
+{
+} form-container.
+;background-color: #ddd
+;padding: 20px
+;width: 300px
+{
+form-container.
+} input, .form-container select
+; width: 100%
+; padding: 10px
+;margin: 10px 0
+{
+} form-container button.
+;background-color: green
+; color: white
+;padding: 10px
+;border: none
+;width: 100%
+小
+{
+} dropbtn.
+;background-color: green
+; color: white
+;padding: 10px
+;border: none
+; cursor: pointer
+;width: 150px
+{
+} dropdown- content.
+;display: none
+;position: absolute
+;background-color: #ddd
+;width: 150px
+box-shadow: 0px 8px 16px
+; rgba(0,0,0,0.2)
+; z-index: 1
+} dropdown-content a.
+; color: black
+; padding: 10px
+; text-decoration: none
+;display: block
+{
+{
+} dropdown:hover .dropdown-content .
+;display: block
+{
+<style/>
+<head>
+  <body>
+<"div class="form-container>
+<label>First Name</label>
+input type="text" placeholder="Your>
+<"...name
+<label>Last Name</label>
+input type="text" placeholder="Your>
+<"...last name
+<label>Country</label>
+<select>
+<option>Australia</option>
+<option>Jordan</option>
+<option>USA</option>
+button type="submit">Submit</>
+<select/>
+<button
+<div/>
+<"div class="dropdown>
+button class="dropbtn">Dropdown</>
+<button
+<"div class="dropdown-content>
+<a href="#">Link 1</a>
+<a href="#">Link 2</a>
+<a href="#">Link 3</a>
+<div/>
+<div/>
+<body/>
+<html/>
+
